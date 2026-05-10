@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" height="800" width="800"  >
+<circle cx="400" cy="400" r="250" style="stroke:black; fill:none; stroke-width:3; "  />
+<line x1="400.0" y1="135.0" x2="400.0" y2="165.0" style="stroke:black; stroke-width:3; "  />
+<text x="400.0" y="125.0" transform="rotate(0.0,400.0,125.0)" style="font:30px sans-serif; text-anchor:middle; "  >
+1</text>
+<line x1="538.4093622133202" y1="174.01803511850343" x2="522.7403778118122" y2="199.6008990673521" style="stroke:black; stroke-width:3; "  />
+<text x="543.6323570138228" y="165.49041380222053" transform="rotate(31.486622850122185,543.6323570138228,165.49041380222053)" style="font:30px sans-serif; text-anchor:middle; "  >
+.0001</text>
+<line x1="632.1610850038597" y1="272.2258609505404" x2="605.8786980222907" y2="286.6908578240641" style="stroke:black; stroke-width:3; "  />
+<text x="640.9218806643827" y="267.4041953260325" transform="rotate(61.17300051923245,640.9218806643827,267.4041953260325)" style="font:30px sans-serif; text-anchor:middle; "  >
+.0010</text>
+<line x1="664.9775325945709" y1="396.54931599634256" x2="634.9800760744308" y2="396.93995946845473" style="stroke:black; stroke-width:3; "  />
+<text x="674.9766847679509" y="396.4191015056385" transform="rotate(89.25390483969078,674.9766847679509,396.4191015056385)" style="font:30px sans-serif; text-anchor:middle; "  >
+.0011</text>
+<line x1="638.394701104035" y1="515.7279848848922" x2="611.4066217337668" y2="502.62670357716854" style="stroke:black; stroke-width:3; "  />
+<text x="647.390727560791" y="520.0950786541334" transform="rotate(115.89411415945044,647.390727560791,520.0950786541334)" style="font:30px sans-serif; text-anchor:middle; "  >
+.0100</text>
+<line x1="565.9264450160018" y1="606.623848682459" x2="547.1423191651337" y2="583.2324695863316" style="stroke:black; stroke-width:3; "  />
+<text x="572.1878202996245" y="614.4209750478349" transform="rotate(141.2342722003537,572.1878202996245,614.4209750478349)" style="font:30px sans-serif; text-anchor:middle; "  >
+.0101</text>
+<line x1="466.8190456641732" y1="656.437546269124" x2="459.2546254003045" y2="627.4068806537515" style="stroke:black; stroke-width:3; "  />
+<text x="469.34051908546274" y="666.1144348075816" transform="rotate(165.39538270942703,469.34051908546274,666.1144348075816)" style="font:30px sans-serif; text-anchor:middle; "  >
+.0110</text>
+<line x1="360.9114542503302" y1="662.1012888010587" x2="365.3365726370853" y2="632.4294447858445" style="stroke:black; stroke-width:3; "  />
+<text x="359.43641478807854" y="671.9919034727968" transform="rotate(188.4823041805246,359.43641478807854,671.9919034727968)" style="font:30px sans-serif; text-anchor:middle; "  >
+.0111</text>
+<line x1="265.1577715404162" y1="628.1284143285386" x2="280.42292947923704" y2="602.3025561026664" style="stroke:black; stroke-width:3; "  />
+<text x="260.0693855608093" y="636.7370337371627" transform="rotate(210.58650025961623,260.0693855608093,636.7370337371627)" style="font:30px sans-serif; text-anchor:middle; "  >
+.1000</text>
+<line x1="191.78159723768943" y1="563.9210076564691" x2="215.35349189002648" y2="545.3639124500764" style="stroke:black; stroke-width:3; "  />
+<text x="183.92429902024375" y="570.1067060586" transform="rotate(231.78822831890088,183.92429902024375,570.1067060586)" style="font:30px sans-serif; text-anchor:middle; "  >
+.1001</text>
+<line x1="147.7447385476196" y1="481.1928757317488" x2="176.30193795732305" y2="472.00122942249425" style="stroke:black; stroke-width:3; "  />
+<text x="138.22567207771846" y="484.25675783483365" transform="rotate(252.1582985307932,138.22567207771846,484.25675783483365)" style="font:30px sans-serif; text-anchor:middle; "  >
+.1010</text>
+<line x1="135.12494400129265" y1="391.8633723397438" x2="165.11079939737274" y2="392.7844999993955" style="stroke:black; stroke-width:3; "  />
+<text x="125.12965886926594" y="391.55632978652665" transform="rotate(271.7595007788487,125.12965886926594,391.55632978652665)" style="font:30px sans-serif; text-anchor:middle; "  >
+.1011</text>
+<line x1="152.02204903429964" y1="306.55517224130216" x2="180.09502461532233" y2="317.13383198756986" style="stroke:black; stroke-width:3; "  />
+<text x="142.66439050729207" y="303.02895232587963" transform="rotate(290.64777194073747,142.66439050729207,303.02895232587963)" style="font:30px sans-serif; text-anchor:middle; "  >
+.1100</text>
+<line x1="193.68762892097797" y1="233.6864240666087" x2="217.04374640162197" y2="252.5143760590681" style="stroke:black; stroke-width:3; "  />
+<text x="185.90225642743" y="227.41044006912225" transform="rotate(308.87315824592594,185.90225642743,227.41044006912225)" style="font:30px sans-serif; text-anchor:middle; "  >
+.1101</text>
+<line x1="253.66194048991122" y1="179.0697568488603" x2="270.22851326463825" y2="204.08072777163082" style="stroke:black; stroke-width:3; "  />
+<text x="248.1397495650022" y="170.7327665412701" transform="rotate(326.4806144190666,248.1397495650022,170.7327665412701)" style="font:30px sans-serif; text-anchor:middle; "  >
+.1110</text>
+<line x1="324.78326048061854" y1="145.89875620911747" x2="333.29836306771836" y2="174.66493475148152" style="stroke:black; stroke-width:3; "  />
+<text x="321.9448929515853" y="136.31003002832944" transform="rotate(343.5106717392751,321.9448929515853,136.31003002832944)" style="font:30px sans-serif; text-anchor:middle; "  >
+.1111</text>
+</svg>
