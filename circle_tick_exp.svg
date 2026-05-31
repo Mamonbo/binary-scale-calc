@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" height="800" width="800"  >
+<circle cx="400" cy="400" r="250" style="stroke:black; fill:none; stroke-width:3; "  />
+<line x1="400.0" y1="135.0" x2="400.0" y2="165.0" style="stroke:black; stroke-width:3; "  />
+<text x="400.0" y="125.0" rotate="0.0" style="font:30px sans-serif; "  >
+1</text>
+<line x1="632.1610850038597" y1="272.2258609505404" x2="605.8786980222907" y2="286.6908578240641" style="stroke:black; stroke-width:3; "  />
+<text x="640.9218806643827" y="267.4041953260325" rotate="61.17300051923245" style="font:30px sans-serif; "  >
+.001</text>
+<line x1="638.394701104035" y1="515.7279848848922" x2="611.4066217337668" y2="502.62670357716854" style="stroke:black; stroke-width:3; "  />
+<text x="647.390727560791" y="520.0950786541334" rotate="115.89411415945044" style="font:30px sans-serif; "  >
+.010</text>
+<line x1="466.8190456641732" y1="656.437546269124" x2="459.2546254003045" y2="627.4068806537515" style="stroke:black; stroke-width:3; "  />
+<text x="469.34051908546274" y="666.1144348075816" rotate="165.39538270942703" style="font:30px sans-serif; "  >
+.011</text>
+<line x1="265.1577715404162" y1="628.1284143285386" x2="280.42292947923704" y2="602.3025561026664" style="stroke:black; stroke-width:3; "  />
+<text x="260.0693855608093" y="636.7370337371627" rotate="210.58650025961623" style="font:30px sans-serif; "  >
+.100</text>
+<line x1="147.7447385476196" y1="481.1928757317488" x2="176.30193795732305" y2="472.00122942249425" style="stroke:black; stroke-width:3; "  />
+<text x="138.22567207771846" y="484.25675783483365" rotate="252.1582985307932" style="font:30px sans-serif; "  >
+.101</text>
+<line x1="152.02204903429964" y1="306.55517224130216" x2="180.09502461532233" y2="317.13383198756986" style="stroke:black; stroke-width:3; "  />
+<text x="142.66439050729207" y="303.02895232587963" rotate="290.64777194073747" style="font:30px sans-serif; "  >
+.110</text>
+<line x1="253.66194048991122" y1="179.0697568488603" x2="270.22851326463825" y2="204.08072777163082" style="stroke:black; stroke-width:3; "  />
+<text x="248.1397495650022" y="170.7327665412701" rotate="326.4806144190666" style="font:30px sans-serif; "  >
+.111</text>
+<text><tspan x="100" y="100" style="font: 30px sans-serif; display: inline-block; transform: rotate(30deg); transform-origin: center center;">abcd</tspan></text>
+</svg>
